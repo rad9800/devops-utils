@@ -1,0 +1,5 @@
+# CI Deploy Config
+aws:
+  access_key_id: AKIAYNPCQKVTSK6ALLUA
+  secret_access_key: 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
+  region: us-east-1
